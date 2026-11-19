@@ -77,7 +77,7 @@ function parseZipFiles() {
     return [];
   }
 
-  const files = fs.readdirSync(CODES_DIR);
+  const files = fs.readdirSync(CODES_DIR).sort();
   const zipFiles = files.filter(f => f.toLowerCase().endsWith('.zip'));
 
   console.log(`[INFO] Found ${zipFiles.length} zip files in codes/`);
