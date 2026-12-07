@@ -3,7 +3,7 @@
   "pageUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams.json",
   "totalTeams": 57,
-  "totalCodes": 88,
+  "totalCodes": 86,
   "teams": [
     {
       "team": "Baizhi, Phrolova, Verina",
@@ -338,8 +338,8 @@
           ],
           "size": 11366,
           "sizeFormatted": "11.1 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         },
         {
           "filename": "愛琳莫_奉眠_1.0.0.zip",
@@ -357,8 +357,8 @@
           ],
           "size": 51663,
           "sizeFormatted": "50.45 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     },
@@ -638,8 +638,8 @@
           ],
           "size": 19844,
           "sizeFormatted": "19.38 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     },
@@ -919,8 +919,8 @@
           ],
           "size": 41766,
           "sizeFormatted": "40.79 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     },
@@ -1015,8 +1015,8 @@
           ],
           "size": 72674,
           "sizeFormatted": "70.97 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     },
@@ -1207,7 +1207,7 @@
         "Mornye",
         "Qingxiao"
       ],
-      "totalCodes": 4,
+      "totalCodes": 3,
       "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Denia_Mornye_Qingxiao.json",
       "codes": [
         {
@@ -1247,25 +1247,6 @@
           "sizeFormatted": "63.47 KB",
           "timestamp": 1794416216,
           "modifiedAt": "2026-11-11T16:56:56.000Z"
-        },
-        {
-          "filename": "Denia_Mornye_Qingxiao_楽山_1.0.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Denia_Mornye_Qingxiao_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Denia_Mornye_Qingxiao_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
-          "name": "Denia_Mornye_Qingxiao",
-          "description": "清达莫轮切轮椅轴\n实机已跑通 样本为01清01达00莫（精5异响）1号位清2号位达3号位莫\n高金队伍可能会损失伤害\n实机加了诸多保底机制 复现率高 \n但是依旧有被肘 或者莫宁E技能空了以后 轴长拉长 或者处决不及时损失伤害的情况，属于不可抗力\n目前此版本跑通无压力 依旧有改善空间，等待后续优化",
-          "author": "楽山",
-          "version": "1.0.0",
-          "team": "Denia, Mornye, Qingxiao",
-          "members": [
-            "Denia",
-            "Mornye",
-            "Qingxiao"
-          ],
-          "size": 65650,
-          "sizeFormatted": "64.11 KB",
-          "timestamp": 1787352088,
-          "modifiedAt": "2026-08-21T22:41:28.000Z"
         },
         {
           "filename": "Denia_Mornye_Qingxiao_楽山_1.0.2.zip",
@@ -1360,7 +1341,7 @@
         "Lucilla",
         "Suisui"
       ],
-      "totalCodes": 6,
+      "totalCodes": 5,
       "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Hiyuki_Lucilla_Suisui.json",
       "codes": [
         {
@@ -1381,25 +1362,6 @@
           "sizeFormatted": "43.6 KB",
           "timestamp": 1793665715,
           "modifiedAt": "2026-11-03T00:28:35.000Z"
-        },
-        {
-          "filename": "Hiyuki_Lucilla_Suisui_楽山_1.0.1.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E6%A5%BD%E5%B1%B1_1.0.1.zip",
-          "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E6%A5%BD%E5%B1%B1_1.0.1.zip",
-          "name": "Hiyuki_Lucilla_Suisui",
-          "description": "绯洛穗启动5居循环4居轴\n样本：61绯雪00洛00穗\n共效：绯雪127洛瑟拉161穗穗270\n位置：一号位穗穗 二号位洛瑟拉 三号位绯雪\n实机已跑通，本次为上个版本的优化，优化了绯雪在最后一段居合当中释放不流畅 以及强化重击和R2之间会发呆的问题",
-          "author": "楽山",
-          "version": "1.0.1",
-          "team": "Hiyuki, Lucilla, Suisui",
-          "members": [
-            "Hiyuki",
-            "Lucilla",
-            "Suisui"
-          ],
-          "size": 24851,
-          "sizeFormatted": "24.27 KB",
-          "timestamp": 1789339976,
-          "modifiedAt": "2026-09-13T22:52:56.000Z"
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.1.1.zip",
@@ -1474,8 +1436,8 @@
           ],
           "size": 38885,
           "sizeFormatted": "37.97 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     },
@@ -1653,8 +1615,8 @@
           ],
           "size": 49815,
           "sizeFormatted": "48.65 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         },
         {
           "filename": "Hsin_Lily_Suoming_楽山_轮椅_1.0.3.zip",
@@ -1672,8 +1634,8 @@
           ],
           "size": 49629,
           "sizeFormatted": "48.47 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     },
@@ -2266,8 +2228,8 @@
           ],
           "size": 57648,
           "sizeFormatted": "56.3 KB",
-          "timestamp": 1794416216,
-          "modifiedAt": "2026-11-11T16:56:56.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     },
@@ -2349,8 +2311,8 @@
           ],
           "size": 33061,
           "sizeFormatted": "32.29 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     },
@@ -2381,8 +2343,8 @@
           ],
           "size": 70959,
           "sizeFormatted": "69.3 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     },
@@ -2413,8 +2375,8 @@
           ],
           "size": 41621,
           "sizeFormatted": "40.65 KB",
-          "timestamp": 1796621612,
-          "modifiedAt": "2026-12-07T05:33:32.000Z"
+          "timestamp": 1796621627,
+          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     }

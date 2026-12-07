@@ -6,7 +6,7 @@
     "Lucilla",
     "Suisui"
   ],
-  "totalCodes": 6,
+  "totalCodes": 5,
   "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Hiyuki_Lucilla_Suisui.json",
   "codes": [
     {
@@ -27,25 +27,6 @@
       "sizeFormatted": "43.6 KB",
       "timestamp": 1793665715,
       "modifiedAt": "2026-11-03T00:28:35.000Z"
-    },
-    {
-      "filename": "Hiyuki_Lucilla_Suisui_楽山_1.0.1.zip",
-      "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E6%A5%BD%E5%B1%B1_1.0.1.zip",
-      "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E6%A5%BD%E5%B1%B1_1.0.1.zip",
-      "name": "Hiyuki_Lucilla_Suisui",
-      "description": "绯洛穗启动5居循环4居轴\n样本：61绯雪00洛00穗\n共效：绯雪127洛瑟拉161穗穗270\n位置：一号位穗穗 二号位洛瑟拉 三号位绯雪\n实机已跑通，本次为上个版本的优化，优化了绯雪在最后一段居合当中释放不流畅 以及强化重击和R2之间会发呆的问题",
-      "author": "楽山",
-      "version": "1.0.1",
-      "team": "Hiyuki, Lucilla, Suisui",
-      "members": [
-        "Hiyuki",
-        "Lucilla",
-        "Suisui"
-      ],
-      "size": 24851,
-      "sizeFormatted": "24.27 KB",
-      "timestamp": 1789339976,
-      "modifiedAt": "2026-09-13T22:52:56.000Z"
     },
     {
       "filename": "Hiyuki_Lucilla_Suisui_楽山_1.1.1.zip",
@@ -120,8 +101,8 @@
       ],
       "size": 38885,
       "sizeFormatted": "37.97 KB",
-      "timestamp": 1796621612,
-      "modifiedAt": "2026-12-07T05:33:32.000Z"
+      "timestamp": 1796621627,
+      "modifiedAt": "2026-12-07T05:33:47.000Z"
     }
   ]
 }

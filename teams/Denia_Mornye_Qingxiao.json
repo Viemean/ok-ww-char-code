@@ -6,7 +6,7 @@
     "Mornye",
     "Qingxiao"
   ],
-  "totalCodes": 4,
+  "totalCodes": 3,
   "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Denia_Mornye_Qingxiao.json",
   "codes": [
     {
@@ -46,25 +46,6 @@
       "sizeFormatted": "63.47 KB",
       "timestamp": 1794416216,
       "modifiedAt": "2026-11-11T16:56:56.000Z"
-    },
-    {
-      "filename": "Denia_Mornye_Qingxiao_楽山_1.0.0.zip",
-      "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Denia_Mornye_Qingxiao_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
-      "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Denia_Mornye_Qingxiao_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
-      "name": "Denia_Mornye_Qingxiao",
-      "description": "清达莫轮切轮椅轴\n实机已跑通 样本为01清01达00莫（精5异响）1号位清2号位达3号位莫\n高金队伍可能会损失伤害\n实机加了诸多保底机制 复现率高 \n但是依旧有被肘 或者莫宁E技能空了以后 轴长拉长 或者处决不及时损失伤害的情况，属于不可抗力\n目前此版本跑通无压力 依旧有改善空间，等待后续优化",
-      "author": "楽山",
-      "version": "1.0.0",
-      "team": "Denia, Mornye, Qingxiao",
-      "members": [
-        "Denia",
-        "Mornye",
-        "Qingxiao"
-      ],
-      "size": 65650,
-      "sizeFormatted": "64.11 KB",
-      "timestamp": 1787352088,
-      "modifiedAt": "2026-08-21T22:41:28.000Z"
     },
     {
       "filename": "Denia_Mornye_Qingxiao_楽山_1.0.2.zip",
