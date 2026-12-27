@@ -3,7 +3,7 @@
   "pageUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main",
   "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams.json",
   "totalTeams": 67,
-  "totalCodes": 101,
+  "totalCodes": 93,
   "teams": [
     {
       "team": "Hiyuki, Lucilla, Suisui",
@@ -13,7 +13,7 @@
         "Lucilla",
         "Suisui"
       ],
-      "totalCodes": 8,
+      "totalCodes": 6,
       "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Hiyuki_Lucilla_Suisui.json",
       "codes": [
         {
@@ -32,8 +32,8 @@
           ],
           "size": 50697,
           "sizeFormatted": "49.51 KB",
-          "timestamp": 1798396514,
-          "modifiedAt": "2026-12-27T18:35:14.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_楽山_1.0.0.zip",
@@ -70,8 +70,8 @@
           ],
           "size": 38869,
           "sizeFormatted": "37.96 KB",
-          "timestamp": 1798396503,
-          "modifiedAt": "2026-12-27T18:35:03.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         },
         {
           "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯0洛3穗_1.0.0.zip",
@@ -93,25 +93,6 @@
           "modifiedAt": "2026-08-19T15:34:47.000Z"
         },
         {
-          "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯2洛3穗_1.0.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E8%BF%9B%E5%85%A5%E5%85%89%E6%98%8E2%E7%BB%AF2%E6%B4%9B3%E7%A9%97_1.0.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E8%BF%9B%E5%85%A5%E5%85%89%E6%98%8E2%E7%BB%AF2%E6%B4%9B3%E7%A9%97_1.0.0.zip",
-          "name": "Hiyuki_Lucilla_Suisui",
-          "description": "4R首4居循环3居合稳定轮椅轴，2链绯雪130，3链穗穗260，2链洛",
-          "author": "进入光明",
-          "version": "1.0.0",
-          "team": "Hiyuki, Lucilla, Suisui",
-          "members": [
-            "Hiyuki",
-            "Lucilla",
-            "Suisui"
-          ],
-          "size": 21618,
-          "sizeFormatted": "21.11 KB",
-          "timestamp": 1787153724,
-          "modifiedAt": "2026-08-19T15:35:24.000Z"
-        },
-        {
           "filename": "緋洛穗_奉眠_1.0.1.zip",
           "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/%E7%B7%8B%E6%B4%9B%E7%A9%97_%E5%A5%89%E7%9C%A0_1.0.1.zip",
           "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/%E7%B7%8B%E6%B4%9B%E7%A9%97_%E5%A5%89%E7%9C%A0_1.0.1.zip",
@@ -127,8 +108,8 @@
           ],
           "size": 65382,
           "sizeFormatted": "63.85 KB",
-          "timestamp": 1798396516,
-          "modifiedAt": "2026-12-27T18:35:16.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         },
         {
           "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.5.zip",
@@ -146,27 +127,8 @@
           ],
           "size": 52415,
           "sizeFormatted": "51.19 KB",
-          "timestamp": 1798396515,
-          "modifiedAt": "2026-12-27T18:35:15.000Z"
-        },
-        {
-          "filename": "绯洛穗_0链绯雪_长按封顶优化_笑嘻Biss_1.0.4.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/%E7%BB%AF%E6%B4%9B%E7%A9%97_0%E9%93%BE%E7%BB%AF%E9%9B%AA_%E9%95%BF%E6%8C%89%E5%B0%81%E9%A1%B6%E4%BC%98%E5%8C%96_%E7%AC%91%E5%98%BBBiss_1.0.4.zip",
-          "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/%E7%BB%AF%E6%B4%9B%E7%A9%97_0%E9%93%BE%E7%BB%AF%E9%9B%AA_%E9%95%BF%E6%8C%89%E5%B0%81%E9%A1%B6%E4%BC%98%E5%8C%96_%E7%AC%91%E5%98%BBBiss_1.0.4.zip",
-          "name": "绯洛穗 0链绯雪 长按封顶优化",
-          "description": "【说明】\n1. 基于 1.0.3 继续修「R1 前重击后多打普攻」：回退 v2/v3 的检测改动（判断前抓帧、盯回路图标、pre_lib_heavy_done），改成减少单次长按时间。\n2. 做法：hold_attack_until_lib 单次按住封顶 HEAVY_HOLD_MAX=2.8 秒 → 松手 → 只轮询 R、不按任何键（wait_lib_quiet，上限 2.5 秒）→ 等不到 R 再按下一轮。\n3. 松手落在重击起手后、重击结束前约 1.8 秒，重击后摇结束时手上没有攻击输入，不会接普攻；R 亮起再按 R1。\n4. 参数敏感：重击后仍多 A 就把 HEAVY_HOLD_MAX 调到 2.6/2.4；R1 变慢或重击打不出就调到 3.0 以上。空手入场（无心念）会多按 1–2 轮，属预期。\n5. 保留 0 链 4 刀路线（启动轴 + 循环轴）；Lucilla.py / Suisui.py 未改。",
-          "author": "笑嘻Biss",
-          "version": "1.0.4",
-          "team": "Hiyuki, Lucilla, Suisui",
-          "members": [
-            "Hiyuki",
-            "Lucilla",
-            "Suisui"
-          ],
-          "size": 38885,
-          "sizeFormatted": "37.97 KB",
-          "timestamp": 1796621627,
-          "modifiedAt": "2026-12-07T05:33:47.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -248,8 +210,8 @@
           ],
           "size": 58774,
           "sizeFormatted": "57.4 KB",
-          "timestamp": 1798396502,
-          "modifiedAt": "2026-12-27T18:35:02.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -357,7 +319,7 @@
         "Chisa",
         "Denia"
       ],
-      "totalCodes": 3,
+      "totalCodes": 2,
       "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Aemeath_Chisa_Denia.json",
       "codes": [
         {
@@ -378,25 +340,6 @@
           "sizeFormatted": "106.24 KB",
           "timestamp": 1788047264,
           "modifiedAt": "2026-08-29T23:47:44.000Z"
-        },
-        {
-          "filename": "Aemeath_Chisa_Denia_楽山_1.0.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Aemeath_Chisa_Denia_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Aemeath_Chisa_Denia_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
-          "name": "Aemeath_Chisa_Denia",
-          "description": "爱达千17S启动+轮椅循环\n样本：61爱 01千 01达\n共效：爱125 千139 达135（仅为参考）\n位置：一号位千 二号位达 三号位爱\n实机已跑通 复现难度中等 主要问题为启动轴受个人环境不同，容易失败。最好确保网络无波动 关闭游戏内插帧 能够稳定60帧 \n需要说明，OK的轴并非完美，只要流程跑的通，不损失过多伤害即可视为接受，如果在意流程完美程度和伤害，请尝试手操。\nTips：如果发现启动轴最后爱弥斯变奏入场强化E没有亮起就重开\n如果发现启动轴爱弥斯仅在达尼娅R2后变奏一次，但强化E亮起 可以继续 但是会损失后续伤害 \n如果发现启动轴最后爱弥斯两次变奏入场成功，且强化E亮起，但是在R1释放前灭了，也视为失败，需要重开\n成功启动的标志为启动轴爱弥斯两次变奏入场且R1后能够接上强化E 此为完美复现\n如果失败，可以开关一下自动战斗的开关，可以更快的进行下次尝试",
-          "author": "楽山",
-          "version": "1.0.0",
-          "team": "Aemeath, Chisa, Denia",
-          "members": [
-            "Aemeath",
-            "Chisa",
-            "Denia"
-          ],
-          "size": 104220,
-          "sizeFormatted": "101.78 KB",
-          "timestamp": 1787839862,
-          "modifiedAt": "2026-08-27T14:11:02.000Z"
         },
         {
           "filename": "Aemeath_Chisa_Denia_楽山_1.0.1.zip",
@@ -554,8 +497,8 @@
           ],
           "size": 53779,
           "sizeFormatted": "52.52 KB",
-          "timestamp": 1798396508,
-          "modifiedAt": "2026-12-27T18:35:08.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -637,8 +580,8 @@
           ],
           "size": 72132,
           "sizeFormatted": "70.44 KB",
-          "timestamp": 1798396509,
-          "modifiedAt": "2026-12-27T18:35:09.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -797,7 +740,7 @@
         "Phrolova",
         "Verina"
       ],
-      "totalCodes": 2,
+      "totalCodes": 1,
       "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Buling_Phrolova_Verina.json",
       "codes": [
         {
@@ -818,25 +761,6 @@
           "sizeFormatted": "18.57 KB",
           "timestamp": 1789184720,
           "modifiedAt": "2026-09-12T03:45:20.000Z"
-        },
-        {
-          "filename": "弗卜维施法顺序v1.2.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/%E5%BC%97%E5%8D%9C%E7%BB%B4%E6%96%BD%E6%B3%95%E9%A1%BA%E5%BA%8Fv1.2.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/%E5%BC%97%E5%8D%9C%E7%BB%B4%E6%96%BD%E6%B3%95%E9%A1%BA%E5%BA%8Fv1.2.0.zip",
-          "name": "弗卜维_施法时序",
-          "description": "卜灵、弗洛洛、维里奈固定启动与循环轴；基于24 FPS目标视频手动时间线完成1.2.0时序调整；处决 F 插在 phase 7 与 phase 14 的固定位置（循环第一轮不打），待实机复测。",
-          "author": "Codex",
-          "version": "1.2.0",
-          "team": "Buling, Phrolova, Verina",
-          "members": [
-            "Buling",
-            "Phrolova",
-            "Verina"
-          ],
-          "size": 19844,
-          "sizeFormatted": "19.38 KB",
-          "timestamp": 1796621627,
-          "modifiedAt": "2026-12-07T05:33:47.000Z"
         }
       ]
     },
@@ -1014,8 +938,8 @@
           ],
           "size": 101836,
           "sizeFormatted": "99.45 KB",
-          "timestamp": 1798396510,
-          "modifiedAt": "2026-12-27T18:35:10.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -1135,8 +1059,8 @@
           ],
           "size": 44300,
           "sizeFormatted": "43.26 KB",
-          "timestamp": 1798396511,
-          "modifiedAt": "2026-12-27T18:35:11.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -1263,8 +1187,8 @@
           ],
           "size": 47990,
           "sizeFormatted": "46.87 KB",
-          "timestamp": 1798396512,
-          "modifiedAt": "2026-12-27T18:35:12.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -1327,8 +1251,8 @@
           ],
           "size": 43054,
           "sizeFormatted": "42.04 KB",
-          "timestamp": 1798396504,
-          "modifiedAt": "2026-12-27T18:35:04.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -1378,8 +1302,8 @@
           ],
           "size": 87721,
           "sizeFormatted": "85.67 KB",
-          "timestamp": 1798396512,
-          "modifiedAt": "2026-12-27T18:35:12.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -1391,28 +1315,9 @@
         "Hiyuki",
         "Youhu"
       ],
-      "totalCodes": 2,
+      "totalCodes": 1,
       "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Chixia_Hiyuki_Youhu.json",
       "codes": [
-        {
-          "filename": "Chixia_Hiyuki_Youhu_楽山_1.0.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Chixia_Hiyuki_Youhu_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Chixia_Hiyuki_Youhu_%E6%A5%BD%E5%B1%B1_1.0.0.zip",
-          "name": "Chixia_Hiyuki_Youhu",
-          "description": "4/6链绯雪单人刷4C队 \n一号位绯雪 二号位釉瑚 三号位赤霞 \n大世界boss最好手动跑过去 再开始刷 \n刷的设置里关闭使用解放共鸣",
-          "author": "楽山",
-          "version": "1.0.0",
-          "team": "Chixia, Hiyuki, Youhu",
-          "members": [
-            "Chixia",
-            "Hiyuki",
-            "Youhu"
-          ],
-          "size": 9562,
-          "sizeFormatted": "9.34 KB",
-          "timestamp": 1790681023,
-          "modifiedAt": "2026-09-29T11:23:43.000Z"
-        },
         {
           "filename": "Chixia_Hiyuki_Youhu_楽山_1.1.0.zip",
           "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Chixia_Hiyuki_Youhu_%E6%A5%BD%E5%B1%B1_1.1.0.zip",
@@ -1429,8 +1334,8 @@
           ],
           "size": 11278,
           "sizeFormatted": "11.01 KB",
-          "timestamp": 1798396502,
-          "modifiedAt": "2026-12-27T18:35:02.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -1493,8 +1398,8 @@
           ],
           "size": 15118,
           "sizeFormatted": "14.76 KB",
-          "timestamp": 1798396504,
-          "modifiedAt": "2026-12-27T18:35:04.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -1595,8 +1500,8 @@
           ],
           "size": 52347,
           "sizeFormatted": "51.12 KB",
-          "timestamp": 1798396513,
-          "modifiedAt": "2026-12-27T18:35:13.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -1659,8 +1564,8 @@
           ],
           "size": 80894,
           "sizeFormatted": "79 KB",
-          "timestamp": 1798396521,
-          "modifiedAt": "2026-12-27T18:35:21.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -1768,7 +1673,7 @@
         "Jinhsi",
         "Shorekeeper"
       ],
-      "totalCodes": 2,
+      "totalCodes": 1,
       "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Hsin_Jinhsi_Shorekeeper.json",
       "codes": [
         {
@@ -1789,25 +1694,6 @@
           "sizeFormatted": "47.06 KB",
           "timestamp": 1791428798,
           "modifiedAt": "2026-10-08T03:06:38.000Z"
-        },
-        {
-          "filename": "Hsin_Jinhsi_Shorekeeper_阿瞎_1.0.21.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Hsin_Jinhsi_Shorekeeper_%E9%98%BF%E7%9E%8E_1.0.21.zip",
-          "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Hsin_Jinhsi_Shorekeeper_%E9%98%BF%E7%9E%8E_1.0.21.zip",
-          "name": "Hsin_Jinhsi_Shorekeeper",
-          "description": "心汐守轴，120共效心已跑通，今汐全程不开大招无共效需求，也不要手动开启大招，大招问题等待后续优化。轴参考B站@一只迷茫的猪基础上做出改动。后续可能会继续优化轴长问题，争取压进30秒",
-          "author": "阿瞎",
-          "version": "1.0.21",
-          "team": "Hsin, Jinhsi, Shorekeeper",
-          "members": [
-            "Hsin",
-            "Jinhsi",
-            "Shorekeeper"
-          ],
-          "size": 13580,
-          "sizeFormatted": "13.26 KB",
-          "timestamp": 1794656774,
-          "modifiedAt": "2026-11-14T11:46:14.000Z"
         }
       ]
     },
@@ -1940,8 +1826,8 @@
           ],
           "size": 68864,
           "sizeFormatted": "67.25 KB",
-          "timestamp": 1798396503,
-          "modifiedAt": "2026-12-27T18:35:03.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         },
         {
           "filename": "心鎖守_奉眠_2.0.0.zip",
@@ -1959,8 +1845,8 @@
           ],
           "size": 76321,
           "sizeFormatted": "74.53 KB",
-          "timestamp": 1798396517,
-          "modifiedAt": "2026-12-27T18:35:17.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         },
         {
           "filename": "心锁守轮椅轴日常.zip",
@@ -2074,8 +1960,8 @@
           ],
           "size": 51082,
           "sizeFormatted": "49.88 KB",
-          "timestamp": 1798396505,
-          "modifiedAt": "2026-12-27T18:35:05.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -2106,8 +1992,8 @@
           ],
           "size": 44500,
           "sizeFormatted": "43.46 KB",
-          "timestamp": 1798396504,
-          "modifiedAt": "2026-12-27T18:35:04.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -2170,8 +2056,8 @@
           ],
           "size": 43926,
           "sizeFormatted": "42.9 KB",
-          "timestamp": 1798396502,
-          "modifiedAt": "2026-12-27T18:35:02.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -2330,7 +2216,7 @@
         "Rover",
         "Zani"
       ],
-      "totalCodes": 3,
+      "totalCodes": 1,
       "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Phoebe_Rover_Zani.json",
       "codes": [
         {
@@ -2349,46 +2235,8 @@
           ],
           "size": 97428,
           "sizeFormatted": "95.14 KB",
-          "timestamp": 1798396506,
-          "modifiedAt": "2026-12-27T18:35:06.000Z"
-        },
-        {
-          "filename": "Phoebe_Rover_Zani_EEEEEEEEdison_1.0.0.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Phoebe_Rover_Zani_EEEEEEEEdison_1.0.0.zip",
-          "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Phoebe_Rover_Zani_EEEEEEEEdison_1.0.0.zip",
-          "name": "Phoebe_Rover_Zani",
-          "description": "菲比一号位开，赞菲光3终夜 建议用于暴打宝箱怪 赞妮0链最低效率不明，测试效率130%，菲比0链最低效率不明，测试效率128%，光主最低效率不明，测试效率149%",
-          "author": "EEEEEEEdison",
-          "version": "1.0.0",
-          "team": "Phoebe, Rover, Zani",
-          "members": [
-            "Phoebe",
-            "Rover",
-            "Zani"
-          ],
-          "size": 20330,
-          "sizeFormatted": "19.85 KB",
-          "timestamp": 1787888368,
-          "modifiedAt": "2026-08-28T03:39:28.000Z"
-        },
-        {
-          "filename": "Phoebe_Rover_Zani_芝士奶酪_1.1.1.zip",
-          "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Phoebe_Rover_Zani_%E8%8A%9D%E5%A3%AB%E5%A5%B6%E9%85%AA_1.1.1.zip",
-          "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Phoebe_Rover_Zani_%E8%8A%9D%E5%A3%AB%E5%A5%B6%E9%85%AA_1.1.1.zip",
-          "name": "Phoebe_Rover_Zani - 4终夜3终夜循环",
-          "description": "【使用说明】\n\n1. 角色共鸣链最低适配：赞01菲00即可，光主无要求。\n   当前测试配置：01赞妮、00菲比（1阶奇幻）、65光主（5阶千古，非刚需）。\n\n2. 角色共鸣效率最低适配：待样本测试。\n   当前测试共鸣效率：\n   - 赞妮117.6%（衍射套首位荣光）\n   - 菲比194.2%（衍射套首位无要求，是脱手释放即可）\n   - 光主125.6%（奶套首位无归）\n\n   目前未完整测试最低共鸣效率，按照攻略赞菲120%以上会舒服一些，基本大招可以循环。\n\n3. 一号位 / 首发角色：\n   菲比。\n\n4. 自动切换治疗位：\n   关闭 OK-WW 自动战斗中的“开局切奶妈/自动切换治疗位”功能。\n\n5. 其他必要备注：\n   尽量不要在赞妮强化E、终夜、R2，以及菲比告解和R释放期间手动闪避或插入技能。\n\n6. 其他不必要备注：\n   使用场景：【低容错战斗】，适用于深塔、矩阵。\n\n   轴特色：\n   - 本轴流程为首轮4终夜，后续3终夜循环。不过由于没有怪物动作识别，所以轴的完美程度一定上还取决于怪，具体能打多少R2要视具体情况而定。在较好的输出环境下可以高容错打出4R2。在被怪肘击后依然可以从当前位置复位，确保流程可以进行（只是可能会掉一些buff），但是如果单次肘击内超时的话就只能重开了。\n   - 个人建议还是自己看时机释放闪避，收益比较高，能减少重开次数。\n\n   以下为本轴所用流程文字详解：\n   - P1为启动轴，重点压缩启动时间并争取赞妮4终夜；菲比告解 → R → E1/Q → 光主 E/Q/R → 赞妮 EA → 菲比 3A + Z1 → 赞妮预充普通E/A/ → 强化E → 菲比补协奏并保留一发Z → 赞妮强化E(此次为强化E释放保护，如果前面被怪打断强化E释放，这里检测到强化E可用会继续释放) + R1 + N1 → 光主机会E → 菲比Z/E1 → 赞妮N2 → 光主优先R → 赞妮N3 → 菲比告解 + R → 赞妮N4 + R2 + EA。\n   - 注意：若因闪避或受击导致第四个终夜尾刀来不及落地，则优先保证R2，因此第四终夜完整尾刀与R2在极端情况下可能二选一，本轴选择保R2。\n   - P2为循环轴，时间相对宽裕，会根据菲比告解与R的剩余CD，动态安排光主AZ、E等动作填轴：菲比Z1 → 赞妮预充E → 赞妮强化E → 菲比Z2并补协奏 → 赞妮强化E(此次为强化E释放保护，如果前面被怪打断强化E释放，这里检测到强化E可用会继续释放) + R1 + N1 → 光主机会技能（有啥放啥，没有就走） → 赞妮N2 → 菲比检查告解及R冷却 → 光主动态AZ/E填轴（按需）→ 菲比告解 + R → 赞妮N3 + R2 + EA → 返回P2循环。\n   \n   不同怪物机制、高难环境、角色配置、电脑性能及游戏运行环境都可能影响循环速度和稳定性。\n\n7. 版本号规范：\n   - 当前版本：1.1.1。\n\n欢迎使用并提出优化意见。\n联系方式：3群，芝士奶酪 QQ 1551547950",
-          "author": "芝士奶酪",
-          "version": "1.1.1",
-          "team": "Phoebe, Rover, Zani",
-          "members": [
-            "Phoebe",
-            "Rover",
-            "Zani"
-          ],
-          "size": 98356,
-          "sizeFormatted": "96.05 KB",
-          "timestamp": 1791619716,
-          "modifiedAt": "2026-10-10T08:08:36.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -2451,8 +2299,8 @@
           ],
           "size": 57222,
           "sizeFormatted": "55.88 KB",
-          "timestamp": 1798396518,
-          "modifiedAt": "2026-12-27T18:35:18.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -2483,8 +2331,8 @@
           ],
           "size": 41355,
           "sizeFormatted": "40.39 KB",
-          "timestamp": 1798396506,
-          "modifiedAt": "2026-12-27T18:35:06.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -2515,8 +2363,8 @@
           ],
           "size": 60380,
           "sizeFormatted": "58.96 KB",
-          "timestamp": 1798396505,
-          "modifiedAt": "2026-12-27T18:35:05.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -2579,8 +2427,8 @@
           ],
           "size": 28529,
           "sizeFormatted": "27.86 KB",
-          "timestamp": 1798396518,
-          "modifiedAt": "2026-12-27T18:35:18.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -2611,8 +2459,8 @@
           ],
           "size": 63519,
           "sizeFormatted": "62.03 KB",
-          "timestamp": 1798396520,
-          "modifiedAt": "2026-12-27T18:35:20.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },
@@ -2694,8 +2542,8 @@
           ],
           "size": 46019,
           "sizeFormatted": "44.94 KB",
-          "timestamp": 1798396520,
-          "modifiedAt": "2026-12-27T18:35:20.000Z"
+          "timestamp": 1798396802,
+          "modifiedAt": "2026-12-27T18:40:02.000Z"
         }
       ]
     },

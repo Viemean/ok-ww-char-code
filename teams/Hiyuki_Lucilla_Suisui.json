@@ -6,7 +6,7 @@
     "Lucilla",
     "Suisui"
   ],
-  "totalCodes": 8,
+  "totalCodes": 6,
   "jsonUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/teams/Hiyuki_Lucilla_Suisui.json",
   "codes": [
     {
@@ -25,8 +25,8 @@
       ],
       "size": 50697,
       "sizeFormatted": "49.51 KB",
-      "timestamp": 1798396514,
-      "modifiedAt": "2026-12-27T18:35:14.000Z"
+      "timestamp": 1798396802,
+      "modifiedAt": "2026-12-27T18:40:02.000Z"
     },
     {
       "filename": "Hiyuki_Lucilla_Suisui_楽山_1.0.0.zip",
@@ -63,8 +63,8 @@
       ],
       "size": 38869,
       "sizeFormatted": "37.96 KB",
-      "timestamp": 1798396503,
-      "modifiedAt": "2026-12-27T18:35:03.000Z"
+      "timestamp": 1798396802,
+      "modifiedAt": "2026-12-27T18:40:02.000Z"
     },
     {
       "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯0洛3穗_1.0.0.zip",
@@ -86,25 +86,6 @@
       "modifiedAt": "2026-08-19T15:34:47.000Z"
     },
     {
-      "filename": "Hiyuki_Lucilla_Suisui_进入光明2绯2洛3穗_1.0.0.zip",
-      "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E8%BF%9B%E5%85%A5%E5%85%89%E6%98%8E2%E7%BB%AF2%E6%B4%9B3%E7%A9%97_1.0.0.zip",
-      "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/Hiyuki_Lucilla_Suisui_%E8%BF%9B%E5%85%A5%E5%85%89%E6%98%8E2%E7%BB%AF2%E6%B4%9B3%E7%A9%97_1.0.0.zip",
-      "name": "Hiyuki_Lucilla_Suisui",
-      "description": "4R首4居循环3居合稳定轮椅轴，2链绯雪130，3链穗穗260，2链洛",
-      "author": "进入光明",
-      "version": "1.0.0",
-      "team": "Hiyuki, Lucilla, Suisui",
-      "members": [
-        "Hiyuki",
-        "Lucilla",
-        "Suisui"
-      ],
-      "size": 21618,
-      "sizeFormatted": "21.11 KB",
-      "timestamp": 1787153724,
-      "modifiedAt": "2026-08-19T15:35:24.000Z"
-    },
-    {
       "filename": "緋洛穗_奉眠_1.0.1.zip",
       "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/%E7%B7%8B%E6%B4%9B%E7%A9%97_%E5%A5%89%E7%9C%A0_1.0.1.zip",
       "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/%E7%B7%8B%E6%B4%9B%E7%A9%97_%E5%A5%89%E7%9C%A0_1.0.1.zip",
@@ -120,8 +101,8 @@
       ],
       "size": 65382,
       "sizeFormatted": "63.85 KB",
-      "timestamp": 1798396516,
-      "modifiedAt": "2026-12-27T18:35:16.000Z"
+      "timestamp": 1798396802,
+      "modifiedAt": "2026-12-27T18:40:02.000Z"
     },
     {
       "filename": "绯洛穗_0链海墟上半轮切轴_笑嘻Biss_1.0.5.zip",
@@ -139,27 +120,8 @@
       ],
       "size": 52415,
       "sizeFormatted": "51.19 KB",
-      "timestamp": 1798396515,
-      "modifiedAt": "2026-12-27T18:35:15.000Z"
-    },
-    {
-      "filename": "绯洛穗_0链绯雪_长按封顶优化_笑嘻Biss_1.0.4.zip",
-      "downloadUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/%E7%BB%AF%E6%B4%9B%E7%A9%97_0%E9%93%BE%E7%BB%AF%E9%9B%AA_%E9%95%BF%E6%8C%89%E5%B0%81%E9%A1%B6%E4%BC%98%E5%8C%96_%E7%AC%91%E5%98%BBBiss_1.0.4.zip",
-      "rawUrl": "https://raw.githubusercontent.com/Viemean/ok-ww-char-code/main/codes/%E7%BB%AF%E6%B4%9B%E7%A9%97_0%E9%93%BE%E7%BB%AF%E9%9B%AA_%E9%95%BF%E6%8C%89%E5%B0%81%E9%A1%B6%E4%BC%98%E5%8C%96_%E7%AC%91%E5%98%BBBiss_1.0.4.zip",
-      "name": "绯洛穗 0链绯雪 长按封顶优化",
-      "description": "【说明】\n1. 基于 1.0.3 继续修「R1 前重击后多打普攻」：回退 v2/v3 的检测改动（判断前抓帧、盯回路图标、pre_lib_heavy_done），改成减少单次长按时间。\n2. 做法：hold_attack_until_lib 单次按住封顶 HEAVY_HOLD_MAX=2.8 秒 → 松手 → 只轮询 R、不按任何键（wait_lib_quiet，上限 2.5 秒）→ 等不到 R 再按下一轮。\n3. 松手落在重击起手后、重击结束前约 1.8 秒，重击后摇结束时手上没有攻击输入，不会接普攻；R 亮起再按 R1。\n4. 参数敏感：重击后仍多 A 就把 HEAVY_HOLD_MAX 调到 2.6/2.4；R1 变慢或重击打不出就调到 3.0 以上。空手入场（无心念）会多按 1–2 轮，属预期。\n5. 保留 0 链 4 刀路线（启动轴 + 循环轴）；Lucilla.py / Suisui.py 未改。",
-      "author": "笑嘻Biss",
-      "version": "1.0.4",
-      "team": "Hiyuki, Lucilla, Suisui",
-      "members": [
-        "Hiyuki",
-        "Lucilla",
-        "Suisui"
-      ],
-      "size": 38885,
-      "sizeFormatted": "37.97 KB",
-      "timestamp": 1796621627,
-      "modifiedAt": "2026-12-07T05:33:47.000Z"
+      "timestamp": 1798396802,
+      "modifiedAt": "2026-12-27T18:40:02.000Z"
     }
   ]
 }
